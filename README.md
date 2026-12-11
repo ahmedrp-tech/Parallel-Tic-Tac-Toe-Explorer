@@ -25,14 +25,13 @@ javac TicTacToeExplorerGUI.java
 java TicTacToeExplorerGUI
 ```
 
-The whole program is one source file with several top-level classes, so no build tool is needed. Compiled `.class` files are committed in the repository; delete them and recompile if your JDK differs from the one that produced them.
+The whole program is one source file with several top-level classes, so no build tool is needed. `javac` writes the class files next to the source and they are ignored by git.
 
 ## Files
 
 | File | Contents |
 | --- | --- |
 | `TicTacToeExplorerGUI.java` | Everything: `Board`, `SingleThreadExplorer`, `ParallelXO`, `ParallelXOWithLogging`, the Swing GUI and `main` |
-| `*.class` | Compiled output, committed with the original submission |
 
 ## Notes and limits
 
